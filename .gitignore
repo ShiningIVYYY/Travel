@@ -1,0 +1,30 @@
+# 照片
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.webp
+*.gif
+*.raw
+*.dng
+*.cr2
+*.cr3
+*.nef
+*.arw
+
+# 视频
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.insv
+*.lrv
+
+# 照片文件夹
+photos/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
